@@ -71,11 +71,11 @@ Opisane ogólnie, bez linków.
 - [adhd-rest-quiz](https://github.com/MrCanon19/adhd-rest-quiz): Quiz: jakiego odpoczynku potrzebujesz? Dla społeczności ADHD. Zero danych, wszystko w przeglądarce.
 - [claude-code-straznicy](https://github.com/MrCanon19/claude-code-straznicy): Hooki i skille do Claude Code na macOS: pułapki zsh zatrzymywane przed wykonaniem, kontrola „Sprawdziłem:” przed „gotowe”, kontrast kolorów, zero halucynacji, czyszczenie dysku
 - [file-size-tool](https://github.com/MrCanon19/file-size-tool): Wygeneruj plik o dowolnej wadze albo zmień wagę pliku (xlsx, heic, mp4, pdf…) w przeglądarce
-- [Json-compilator](https://github.com/MrCanon19/Json-compilator): Narzedzie webowe do naprawy, formatowania i walidacji JSON
-- [marini-linkedin-assets](https://github.com/MrCanon19/marini-linkedin-assets): Publiczne assety (karuzele PDF) do postów LinkedIn: automatyzacja Buffer
+- [Json-compilator](https://github.com/MrCanon19/Json-compilator): Narzędzie w przeglądarce do naprawy, formatowania i walidacji JSON
+- [marini-linkedin-assets](https://github.com/MrCanon19/marini-linkedin-assets): Pliki do postów na LinkedIn (karuzele PDF), które Buffer publikuje automatycznie
 - [na-wypadek-przewodnik](https://github.com/MrCanon19/na-wypadek-przewodnik): Na wypadek, gdyby mnie zabrakło: lista krok po kroku, prompty do AI, szablony i skrypty, żeby bliscy nie zostali z chaosem (Polska)
 - [ultra-feed](https://github.com/MrCanon19/ultra-feed): Ultra Rooms: feed dostępności i cen pokoi z SON dla platform najmu
 - [YT-Comments-Scraper](https://github.com/MrCanon19/YT-Comments-Scraper): Skrypt Tampermonkey do eksportu zanonimizowanych komentarzy z YouTube
-- [yt-smart-summary](https://github.com/MrCanon19/yt-smart-summary): Structured YouTube video summaries in 4 sections: TL;DR, Key points, Insights, Takeaways. Powered by Groq LLaMA (free tier).
+- [yt-smart-summary](https://github.com/MrCanon19/yt-smart-summary): Streszczenia filmów z YouTube w 4 częściach: TL;DR, najważniejsze punkty, wnioski i co z tego wziąć. Działa na darmowym Groq LLaMA.
 
 <sub>Lista generuje się sama z [https://michalmarini.pl/realizacje/](https://michalmarini.pl/realizacje/) i z moich publicznych repozytoriów.</sub>
